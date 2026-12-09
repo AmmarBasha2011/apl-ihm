@@ -1,20 +1,20 @@
 {
-  "name": "ihm",
-  "package": "ihm",
-  "version": "1.0.0",
-  "title": "مكتبة ihm — مكتبة ihm للغة APL للغة APL",
-  "description": "مكتبة ihm للغة APL. كلمات عربية للغة APL تلف حزمة ihm.",
-  "entry": "ihm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ihm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ihm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ihm"
+ "name": "ihm",
+ "package": "ihm",
+ "version": "1.0.0",
+ "title": "مكتبة ihm للغة APL",
+ "description": "مكتبة ihm للغة APL. كلمات عربية للغة APL تلف حزمة ihm.",
+ "entry": "ihm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ihm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ihm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ihm"
 }
