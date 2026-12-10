@@ -3,7 +3,7 @@
  "package": "ihm",
  "version": "1.0.0",
  "title": "مكتبة ihm للغة APL",
- "description": "مكتبة ihm للغة APL. كلمات عربية للغة APL تلف حزمة ihm.",
+ "description": "التعامل مع ملفات IHM البنيوية للأحياء الجزيئية بأسماء عربية: أبجديات DNA والببتيدات.",
  "entry": "ihm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
